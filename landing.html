@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriTech — Smart Farming Solutions</title>
+    <link rel="stylesheet" href="landing.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main">
+        <header class="header">
+            <a href="#" class="logo">
+                <span class="logo-icon">🌱</span>
+                <span class="logo-text">AgriTech</span>
+            </a>
+            <nav class="nav" id="main-nav">
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="About.html">About</a></li>
+                    <li><a href="Services.html">Services</a></li>
+                    <li class="nav-dropdown">
+                        <select name="project" aria-label="Project menu">
+                            <option>Project</option>
+                            <option>Gallery</option>
+                            <option>Gallery Details</option>
+                        </select>
+                    </li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Pages</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                </ul>
+                <button class="btn btn-primary">Get a Quote</button>
+            </nav>
+            <button class="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+                <span></span><span></span><span></span>
+            </button>
+        </header>
+
+        <section class="hero">
+            <div class="hero-content">
+                <span class="hero-badge">🌾 Sustainable Agriculture</span>
+                <h1>Growing the Future with <span class="highlight">Smart Farming</span></h1>
+                <p>Harness IoT sensors, AI crop analytics, and precision irrigation to boost yields, reduce waste, and build a greener tomorrow.</p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary btn-lg">Start Your Farm</button>
+                    <button class="btn btn-outline btn-lg">Watch Demo</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <strong>12K+</strong>
+                        <span>Farms Connected</span>
+                    </div>
+                    <div class="stat">
+                        <strong>35%</strong>
+                        <span>Higher Yields</span>
+                    </div>
+                    <div class="stat">
+                        <strong>50M</strong>
+                        <span>Liters Saved</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-card hero-card-main">
+                    <div class="card-icon">🚜</div>
+                    <h3>Field Monitoring</h3>
+                    <p>Real-time soil & weather data</p>
+                    <div class="progress-bar"><div class="progress-fill" style="width: 78%"></div></div>
+                    <span class="card-meta">Soil moisture: 78%</span>
+                </div>
+                <div class="hero-card hero-card-float">
+                    <div class="card-icon">🌽</div>
+                    <h4>Crop Health</h4>
+                    <p class="status-good">● Excellent</p>
+                </div>
+                <div class="hero-card hero-card-float-2">
+                    <div class="card-icon">💧</div>
+                    <h4>Irrigation</h4>
+                    <p>Auto-scheduled</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="section-header">
+                <span class="section-tag">Our Features</span>
+                <h2>Everything Your Farm Needs</h2>
+                <p>Modern tools designed for farmers, agronomists, and agricultural businesses.</p>
+            </div>
+            <div class="features-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">📡</div>
+                    <h3>IoT Sensors</h3>
+                    <p>Monitor soil moisture, temperature, and humidity across every field in real time.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>AI Crop Analysis</h3>
+                    <p>Detect pests, diseases, and nutrient deficiencies early with machine learning.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">💧</div>
+                    <h3>Smart Irrigation</h3>
+                    <p>Automated watering schedules that conserve water and optimize crop growth.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Yield Forecasting</h3>
+                    <p>Predict harvest volumes and plan logistics with data-driven insights.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">🛰️</div>
+                    <h3>Satellite Mapping</h3>
+                    <p>High-resolution field maps to track crop health and plan rotations.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Mobile Dashboard</h3>
+                    <p>Manage your entire operation from anywhere with our farmer-friendly app.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="cta">
+            <div class="cta-inner">
+                <h2>Ready to Transform Your Harvest?</h2>
+                <p>Join thousands of farmers already using AgriTech to grow smarter and sustainably.</p>
+                <button class="btn btn-light btn-lg">Get a Quote</button>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-brand">
+                <span class="logo-icon">🌱</span>
+                <span class="logo-text">AgriTech</span>
+            </div>
+            <p>&copy; 2026 AgriTech. Cultivating innovation for a greener world.</p>
+        </footer>
+    </div>
+    <script>
+        const menuBtn = document.querySelector('.mobile-menu-btn');
+        const nav = document.getElementById('main-nav');
+        const navLinks = nav.querySelectorAll('.nav-links a');
+
+        function setMenuOpen(open) {
+            document.body.classList.toggle('menu-open', open);
+            menuBtn.setAttribute('aria-expanded', open);
+            menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        }
+
+        menuBtn.addEventListener('click', () => {
+            setMenuOpen(!document.body.classList.contains('menu-open'));
+        });
+
+        navLinks.forEach((link) => {
+            link.addEventListener('click', () => setMenuOpen(false));
+        });
+
+        nav.addEventListener('click', (e) => {
+            if (e.target === nav) setMenuOpen(false);
+        });
+
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 960) setMenuOpen(false);
+        });
+    </script>
+</body>
+</html>
